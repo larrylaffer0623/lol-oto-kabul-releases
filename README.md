@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/Instalocke-Kurulum.exe"><b>⬇ Kurulum dosyasını indir</b></a> ·
-  <a href="https://instalocke.com.tr">Web sitesi</a>
+  <a href="https://instalocke.com.tr">Web sitesi</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
 <p align="center"><img src="img/main-2x.webp" width="820" alt="Instalocke'un Otomasyon sekmesi: rol bazlı ban ve pick sırası, büyüler, canlı akış ve otomasyon anahtarları"></p>
@@ -22,7 +23,8 @@
 - **Şampiyonlar:** İstediğin şampiyonun rünlerine, eşya sırasına, yeteneklerine ve orman rotasına maça girmeden bakarsın. O şampiyonla oynadığın maçlar da aynı sayfada.
 - **Rakibe göre seçim ve ban:** Şampiyon seçiminde kendi şampiyonlarının rakibe karşı kazanma yüzdesi, o rakibi en çok yenenler, ban sırasında da seni en çok zorlayan rakipler yazar.
 - **Kadro gücü:** Şampiyon seçiminde ve maç yüklenirken iki kadronun tahmini kazanma ihtimali; kısa, orta ve uzun maçlarda ayrı ayrı, onu en çok etkileyen şampiyonlarla. Yalnız şampiyonlara bakar, oyunculara değil.
-- **Maç önerileri:** Rünleri ve eşyaları rakibine göre kazanma yüzdeleriyle, ormancıya da rota önerir; eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Yüzdeler Blitz.gg'nin herkese açık istatistiklerinden gelir. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Seçim, ban ve maç önerileri kapalı gelir, istersen açarsın.
+- **Maç önerileri:** Rünleri ve eşyaları rakibine göre kazanma yüzdeleriyle, ormancıya da rota önerir; eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Yüzdeler herkese açık dereceli maç istatistiklerinden gelir. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Seçim, ban ve maç önerileri kapalı gelir, istersen açarsın.
+- **Türkçe ve İngilizce:** Kurulum, program ve telefon ekranı iki dilde. İlk kurulumda Windows'un diline uyar, Ayarlar'dan değiştirirsin.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
 
 ## Kurulum
