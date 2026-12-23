@@ -23,8 +23,8 @@
 - **Şampiyonlar:** İstediğin şampiyonun rünlerine, eşya sırasına, yeteneklerine ve orman rotasına maça girmeden bakarsın. O şampiyonla oynadığın maçlar da aynı sayfada.
 - **Rakibe göre seçim ve ban:** Şampiyon seçiminde kendi şampiyonlarının rakibe karşı kazanma yüzdesi, o rakibi en çok yenenler, ban sırasında da seni en çok zorlayan rakipler yazar.
 - **Kadro gücü:** Şampiyon seçiminde ve maç yüklenirken iki kadronun tahmini kazanma ihtimali; kısa, orta ve uzun maçlarda ayrı ayrı, onu en çok etkileyen şampiyonlarla. Yalnız şampiyonlara bakar, oyunculara değil.
-- **Maç önerileri:** Rünleri ve eşyaları rakibine göre kazanma yüzdeleriyle, ormancıya da rota önerir; eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Yüzdeler herkese açık dereceli maç istatistiklerinden gelir. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Seçim, ban ve maç önerileri kapalı gelir, istersen açarsın.
-- **Türkçe ve İngilizce:** Kurulum, program ve telefon ekranı iki dilde. İlk kurulumda Windows'un diline uyar, Ayarlar'dan değiştirirsin.
+- **Maç önerileri:** Rünleri ve eşyaları rakibine göre kazanma yüzdeleriyle, ormancıya da rota önerir. Rün kartına bir kez basarsın, rünlerin hemen değişir; eşyalar oyun içi dükkâna "Instalocke" seti olarak gelir. Yüzdeler herkese açık dereceli maç istatistiklerinden gelir. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Seçim, ban ve maç önerileri kapalı gelir, istersen açarsın.
+- **Türkçe ve İngilizce:** Kurulum, program ve telefon ekranı iki dilde. İlk kurulumda Windows'un diline uyar, sağ üstteki TR EN ile değiştirirsin.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
 
 ## Kurulum

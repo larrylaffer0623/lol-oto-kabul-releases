@@ -23,8 +23,8 @@
 - **Champions:** Look up runes, item order, skill order and the jungle path of any champion before you queue. Your own games with that champion are on the same page.
 - **Picks and bans for your matchup:** Champion select shows how often your champions win against your opponent and who beats that opponent most; while you ban, it shows who gives you the most trouble.
 - **Comp strength:** In champion select and on the loading screen, an estimate of each team's chance to win, for short, medium and long matches, with the champions that matter most. It looks only at champions, not at players.
-- **Match suggestions:** Suggests runes and items with their win rates against your opponent, and a path if you jungle. Your items wait in the in-game shop as a set named "Instalocke". The percentages come from public statistics of ranked matches. While the match loads, it shows both teams' ranks as League displays them. Suggestions for picks, bans and the match are off after the first install; you turn them on if you want them.
-- **English and Turkish:** The installer, the program and the phone page come in both languages. A new installation follows the language of Windows; you can change it in Settings.
+- **Match suggestions:** Suggests runes and items with their win rates against your opponent, and a path if you jungle. One click on a rune card changes your runes at once. Your items wait in the in-game shop as a set named "Instalocke". The percentages come from public statistics of ranked matches. While the match loads, it shows both teams' ranks as League displays them. Suggestions for picks, bans and the match are off after the first install; you turn them on if you want them.
+- **English and Turkish:** The installer, the program and the phone page come in both languages. A new installation follows the language of Windows; TR EN at the top right changes it.
 - **Updates itself:** Downloads a new version by itself, installs it when you are not in a queue or a match, and opens again.
 
 ## Setup
