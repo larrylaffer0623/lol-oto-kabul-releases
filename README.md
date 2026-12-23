@@ -18,7 +18,7 @@
 - **Ban sırası:** Her rol için 3 ban seçersin. Seçtiğin şampiyon banlanmış ya da alınmışsa sıradakini banlar.
 - **Pick sırası:** Top, Jungle, Mid, ADC ve Support için 3'er şampiyon seçersin.
 - **Büyüler ve rünler:** Her rol için D ve F büyülerini ayrı ayrı ayarlar. İstersen LoL'ün önerdiği rünleri de Instalocke adlı sayfaya yazar.
-- **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar. Maça tıklayınca iki takım, istatistikler, zaman çizelgesi ve grafikler açılır; son maçlarından ne yapman gerektiğini çıkarır.
+- **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar. Maça tıklayınca iki takım, istatistikler, zaman çizelgesi ve grafikler açılır; son maçlarından ne yapman gerektiğini çıkarır. Birlikte oynadıklarınla kaç maç kazandığını da gösterir.
 - **Şampiyonlar:** İstediğin şampiyonun rünlerine, eşya sırasına, yeteneklerine ve orman rotasına maça girmeden bakarsın. O şampiyonla oynadığın maçlar da aynı sayfada.
 - **Maç önerileri:** Rün, eşya ve orman rotası önerir, eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Kapalı gelir, istersen açarsın.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
@@ -28,7 +28,7 @@
 1. [Instalocke-Kurulum.exe](https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/Instalocke-Kurulum.exe) dosyasını indir (Windows 10 / 11).
 2. Dosyaya çift tıkla. Yönetici izni istemez.
 3. Windows "bilgisayarınızı korudu" uyarısı verirse **Ek bilgi → Yine de çalıştır** de. Uyarı, program ücretli bir sertifikayla imzalanmadığı için çıkar.
-4. Otomasyon sekmesinde rollerini ayarla, sonra **BAŞLAT** düğmesine ya da F8'e bas.
+4. Bitti. Instalocke bilgisayarla birlikte açılır, LoL'ü tepside bekler ve LoL açılınca kendiliğinden başlar; maçı senin yerine kabul eder. Otomatik ban, pick ve büyüyü Otomasyon sekmesinde rollerini seçince açarsın. Durdurmak için F8.
 
 Program oyunun belleğine dokunmaz, oyuna kod eklemez, oyuna tuş ya da tıklama göndermez; LoL'ün kendi yerel API'leriyle konuşur. Yükleme yüzdesini ekrandan okur. Maç önerilerini açarsan LoL'ün eşya seti klasörüne tek bir dosya koyar, kapatınca siler. Riot bu tür araçları resmî olarak onaylamıyor, kullanım sorumluluğu sana ait.
 
