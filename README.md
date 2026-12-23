@@ -5,7 +5,7 @@
 <p align="center">League of Legends için ücretsiz Windows asistanı. Maçı kabul eder, role göre ban ve pick yapar, telefonundan yönetilir.</p>
 
 <p align="center">
-  <a href="https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/LoLOtoKabul-Kurulum.exe"><b>⬇ Kurulum dosyasını indir</b></a> ·
+  <a href="https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/Instalocke-Kurulum.exe"><b>⬇ Kurulum dosyasını indir</b></a> ·
   <a href="https://instalocke.com.tr">Web sitesi</a>
 </p>
 
@@ -25,7 +25,7 @@
 
 ## Kurulum
 
-1. [LoLOtoKabul-Kurulum.exe](https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/LoLOtoKabul-Kurulum.exe) dosyasını indir (Windows 10 / 11).
+1. [Instalocke-Kurulum.exe](https://github.com/larrylaffer0623/lol-oto-kabul-releases/releases/latest/download/Instalocke-Kurulum.exe) dosyasını indir (Windows 10 / 11).
 2. Dosyaya çift tıkla. Yönetici izni istemez.
 3. Windows "bilgisayarınızı korudu" uyarısı verirse **Ek bilgi → Yine de çalıştır** de. Uyarı, program ücretli bir sertifikayla imzalanmadığı için çıkar.
 4. Otomasyon sekmesinde rollerini ayarla, sonra **BAŞLAT** düğmesine ya da F8'e bas.
