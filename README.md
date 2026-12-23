@@ -18,8 +18,8 @@
 - **Ban sırası:** Her rol için 3 ban seçersin. Seçtiğin şampiyon banlanmış ya da alınmışsa sıradakini banlar.
 - **Pick sırası:** Top, Jungle, Mid, ADC ve Support için 3'er şampiyon seçersin.
 - **Büyüler ve rünler:** Her rol için D ve F büyülerini ayrı ayrı ayarlar. İstersen LoL'ün önerdiği rünleri de Instalocke adlı sayfaya yazar.
-- **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar.
-- **Maç önerileri:** Rün, eşya ve orman rotası önerir. Kapalı gelir, istersen açarsın.
+- **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar. Maça tıklayınca iki takım, istatistikler, zaman çizelgesi ve grafikler açılır; son maçlarından ne yapman gerektiğini çıkarır.
+- **Maç önerileri:** Rün, eşya ve orman rotası önerir, eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Kapalı gelir, istersen açarsın.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
 
 ## Kurulum
@@ -29,6 +29,6 @@
 3. Windows "bilgisayarınızı korudu" uyarısı verirse **Ek bilgi → Yine de çalıştır** de. Uyarı, program ücretli bir sertifikayla imzalanmadığı için çıkar.
 4. Otomasyon sekmesinde rollerini ayarla, sonra **BAŞLAT** düğmesine ya da F8'e bas.
 
-Program oyunun dosyalarına ya da belleğine dokunmaz; LoL'ün kendi yerel API'leriyle konuşur. Riot bu tür araçları resmî olarak onaylamıyor, kullanım sorumluluğu sana ait.
+Program oyunun belleğine dokunmaz, oyuna kod eklemez, oyuna tuş ya da tıklama göndermez; LoL'ün kendi yerel API'leriyle konuşur. Yükleme yüzdesini ekrandan okur. Maç önerilerini açarsan LoL'ün eşya seti klasörüne tek bir dosya koyar, kapatınca siler. Riot bu tür araçları resmî olarak onaylamıyor, kullanım sorumluluğu sana ait.
 
 > Bu depo yalnız kurulum dosyalarını barındırır. Ekran görüntüsü örnek verilerle hazırlandı. Instalocke Riot Games ile bağlantılı değildir. League of Legends, Riot Games, Inc. şirketinin ticari markasıdır.
