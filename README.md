@@ -19,7 +19,8 @@
 - **Pick sırası:** Top, Jungle, Mid, ADC ve Support için 3'er şampiyon seçersin.
 - **Büyüler ve rünler:** Her rol için D ve F büyülerini ayrı ayrı ayarlar. İstersen LoL'ün önerdiği rünleri de Instalocke adlı sayfaya yazar.
 - **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar. Maça tıklayınca iki takım, istatistikler, zaman çizelgesi ve grafikler açılır; son maçlarından ne yapman gerektiğini çıkarır.
-- **Maç önerileri:** Rün, eşya ve orman rotası önerir, eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Kapalı gelir, istersen açarsın.
+- **Şampiyonlar:** İstediğin şampiyonun rünlerine, eşya sırasına, yeteneklerine ve orman rotasına maça girmeden bakarsın. O şampiyonla oynadığın maçlar da aynı sayfada.
+- **Maç önerileri:** Rün, eşya ve orman rotası önerir, eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Kapalı gelir, istersen açarsın.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
 
 ## Kurulum
