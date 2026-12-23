@@ -21,6 +21,7 @@
 - **Profil ve maç geçmişi:** Programı açınca son girdiğin hesabın rütbesi ve son maçları karşına çıkar. Maça tıklayınca iki takım, istatistikler, zaman çizelgesi ve grafikler açılır; son maçlarından ne yapman gerektiğini çıkarır. Birlikte oynadıklarınla kaç maç kazandığını da gösterir.
 - **Şampiyonlar:** İstediğin şampiyonun rünlerine, eşya sırasına, yeteneklerine ve orman rotasına maça girmeden bakarsın. O şampiyonla oynadığın maçlar da aynı sayfada.
 - **Rakibe göre seçim ve ban:** Şampiyon seçiminde kendi şampiyonlarının rakibe karşı kazanma yüzdesi, o rakibi en çok yenenler, ban sırasında da seni en çok zorlayan rakipler yazar.
+- **Kadro gücü:** Şampiyon seçiminde ve maç yüklenirken iki kadronun tahmini kazanma ihtimali; kısa, orta ve uzun maçlarda ayrı ayrı, onu en çok etkileyen şampiyonlarla. Yalnız şampiyonlara bakar, oyunculara değil.
 - **Maç önerileri:** Rünleri ve eşyaları rakibine göre kazanma yüzdeleriyle, ormancıya da rota önerir; eşyaları oyun içi dükkâna "Instalocke" seti olarak koyar. Yüzdeler Blitz.gg'nin herkese açık istatistiklerinden gelir. Maç yüklenirken iki takımın LoL'de görünen rütbelerini yan yana gösterir. Seçim, ban ve maç önerileri kapalı gelir, istersen açarsın.
 - **Kendini günceller:** Yeni sürümü kendisi indirir, maçta ya da kuyrukta değilken kurup yeniden açılır.
 
